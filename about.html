@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="about.css">
+  </head>
+  <body>
+    <header class="header">
+       <nav class="nav">
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">HOME</a>
+          <a href="thanks.html">THANKS</a>
+          <a href="about.html">ABOUT</a>
+          <a href="blog.html">BLOG</a>
+          <a href="contact.html">CONTACT</a>
+          <a href="projects.html">PROJECTS</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+    </header>
+    <h1>About Me</h1>
+    <p>
+      I am SAYO CLAUDINE NKFUNJE, a passionate and determined software
+      engineering student eager to learn and grow in the tech domain.
+      I am still getting used
+      to the computer domain, but everyday i grow more confident as i explore
+      technology. I enjoy coding, reason being that, it allows me to bring ideas to life through creative solutions hence, making me grow intellectually. So far, i have learned HTML, CSS,
+      JavaScript, PHP and MySQL and i continue to expand my skills. 
+      Beyond programming, i also explore Adobe Illustrator and Photoshop to add a
+      creative edge to my projects. Aside that, i love singing, skating, eating
+      good food to stay energized and challenging myself with new problems to
+      solve everyday. 
+
+      I aim to combine Technological Knowledge and 
+      Creativity to build solutions that are Useful, Innovative and Impactful. In essence, projects and solutions which will inspire others and contribute positively to the growth of technology while
+      growing into a skilled Web Developer and Designer.
+    </p>
+
+    
+    <footer>
+      <p> “Built by Claudine | © 2025. All rights Reserved.” </p>
+
+    </footer>
+
+  </body>
+</html>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("navLinks");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomePage . Claudine</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">HOME</a>
+          <a href="thanks.html">THANKS</a>
+          <a href="about.html">ABOUT</a>
+          <a href="blog.html">BLOG</a>
+          <a href="contact.html">CONTACT</a>
+          <a href="projects.html">PROJECTS</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1 class="h1">
+          Hi, Welcome To my Portfolio! <br />I'm <span id="typed"></span>
+        </h1>
+      </section>
+
+      <section>
+        <h2>Quick Facts</h2>
+        <ul>
+          <li>Based in Cameroon.</li>
+          <li>Enjoys coding, eating, and solving problems.</li>
+          <li>Currently getting used to the computer domain.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>“Built by Claudine | © 2025. All rights Reserved.”</p>
+    </footer>
+  </body>
+</html>
+
+<script>
+  const typedText = document.getElementById("typed");
+  const textArray = [
+    "Claudine",
+    "an Aspiring Developer",
+    "a Problem Solver",
+    "a Lifelong Learner",
+  ];
+  let arrayIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+
+  function typeEffect() {
+    const currentText = textArray[arrayIndex];
+
+    if (!isDeleting) {
+      // Add one character at a time
+      typedText.textContent = currentText.substring(0, charIndex + 1);
+      charIndex++;
+      if (charIndex === currentText.length) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1500); // pause at full word
+        return;
+      }
+    } else {
+      // Delete one character at a time
+      typedText.textContent = currentText.substring(0, charIndex - 1);
+      charIndex--;
+      if (charIndex === 0) {
+        isDeleting = false;
+        arrayIndex = (arrayIndex + 1) % textArray.length; // loop back
+      }
+    }
+
+    setTimeout(typeEffect, isDeleting ? 50 : 100);
+  }
+
+  // Start typing
+  typeEffect();
+</script>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("navLinks");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>

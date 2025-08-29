@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects · Claudine</title>
+    <link rel="stylesheet" href="projects.css" />
+  </head>
+  <body>
+    <header class="header">
+       <nav class="nav">
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">HOME</a>
+          <a href="thanks.html">THANKS</a>
+          <a href="about.html">ABOUT</a>
+          <a href="blog.html">BLOG</a>
+          <a href="contact.html">CONTACT</a>
+          <a href="projects.html">PROJECTS</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+    </header>
+    <main>
+      <h1>Projects</h1>
+      <article id="project-1">
+        <h2>Project One</h2>
+        <p>Short description of project one.</p>
+      </article>
+      <article id="project-2">
+        <h2>Project Two</h2>
+        <p>Short description of project two.</p>
+      </article>
+      <article id="project-3">
+        <h2>Project Three</h2>
+        <p>Short description of project three.</p>
+      </article>
+    </main>
+   
+    <footer>
+      <p> “Built by Claudine | © 2025. All rights Reserved.” </p>
+    </footer>
+   
+  </body>
+</html>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("navLinks");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>

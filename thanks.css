@@ -1,0 +1,144 @@
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+:root {
+  --bg: #070812;        
+  --card: #0E1626;     
+  --deep: #152540;      
+  --accent: #4F74D6;    
+  --accent-2: #6FE3E2;  
+  --muted: #98A6D8;     
+  --text: #E8ECFF;     
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.header {
+  background: var(--card);
+  padding: 20px 40px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  
+
+}
+
+.nav-links {
+  display: flex; 
+  gap: 15px;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+ 
+}
+
+.nav-links a:hover {
+  color: var(--accent-2);
+}
+
+.nav-links a.active {
+  color: var(--accent);
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent);
+}
+
+
+.hamburger {
+  display: none; 
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
+
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none; 
+    flex-direction: column;
+    background: var(--card);
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 150px;
+    padding: 10px;
+    border-radius: 8px;
+    gap: 10px;
+  }
+
+  .nav-links.active {
+    display: flex; 
+  }
+
+  .hamburger {
+    display: flex; 
+  }
+}
+
+
+main {
+  flex: 1;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+main h1 {
+  font-size: 2.5rem;
+  color: var(--accent-2);
+  margin-bottom: 20px;
+}
+
+main p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+main a {
+  color: var(--accent);
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+main a:hover {
+  color: var(--accent-2);
+}
+
+
+footer {
+  background-color: var(--deep);
+  text-align: center;
+  padding: 15px 20px;
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+

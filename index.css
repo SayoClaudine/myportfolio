@@ -1,0 +1,153 @@
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;  
+  box-sizing: border-box;
+}
+
+
+:root {
+  --bg: #070812;        
+  --card: #0E1626;     
+  --deep: #152540;      
+  --accent: #4F74D6;   
+  --accent-2: #6FE3E2;  
+  --muted: #98A6D8;     
+  --text: #E8ECFF;  
+  --harmburger-side: left;    
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("image20.jpg");
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+
+.hero {
+  text-align: center;
+  margin-top: 60px;
+}
+
+#typed {
+  color: var(--accent-2);
+  font-weight: bold;
+  border-right: 2px solid var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+
+.header {
+  background: var(--card);
+  padding: 20px 40px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+ position: relative;
+ 
+}
+
+
+.nav-links {
+  display: flex; 
+  gap: 15px;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+ 
+}
+
+.nav-links a:hover {
+  color: var(--accent-2);
+}
+
+.nav-links a.active {
+  color: var(--accent);
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent);
+}
+
+
+.hamburger {
+  display: none; 
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
+
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none; 
+    flex-direction: column;
+    background: var(--card);
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 150px;
+    padding: 10px;
+    border-radius: 8px;
+    gap: 10px;
+  }
+
+  .nav-links.active {
+    display: flex; 
+  }
+
+  .hamburger {
+    display: flex; 
+  }
+}
+
+
+main {
+  flex: 1;
+  padding: 40px;
+}
+
+main h1, main h2 {
+  color: var(--card);
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+main p, main li {
+  color: var(--text);
+  margin-bottom: 10px;
+  font-weight: 600;
+  margin-left:40px;
+  font-size: 1.5rem;
+
+}
+
+
+footer {
+  background: var(--deep);
+  text-align: center;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
